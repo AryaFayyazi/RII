@@ -1,0 +1,14 @@
+# sha256 of the data files used. They are not redistributed: rebuild or download them, then compare.
+21deb05850731d04c2e6a229369c7fccd6fb265e7345005e49c154cc82560d0a  data/upd/fcfresh/fcfresh_v1.json   # FC-fresh v1 (development), built by scripts/fcfresh_build.py
+1d8bf59ceb6443cbbf32b8feeabdcd54d35d40fd1de0866c00c111a299cdae00  data/upd/fcfresh/fcfresh_v3.json   # FC-fresh v3 (test), built by scripts/fcfresh_build_v3.py
+35cec47ab95298989a8bf0b56ffce060783235ba39dbc43d4cea5ab8f288eac1  data/upd/fcfresh/fcsynth.json   # FC-synth, built by scripts/fcsynth_build.py
+e6f3b236c3d9e7b01025138734e2cd81081447946cb4a7aa83cd74317544bc59  data/upd/fcfresh/fcsynth2.json   # FC-synth 2, built by scripts/fcsynth2_build.py
+fba72f48e9751c513076da23e5e00238a5f9b9269c45fa52a1dfab38a9183972  data/upd/fcsel/fcsel_v1.json   # FC-Sel (review controls), built by scripts/fcsel_build.py
+b424f00313c3c45c2b7eb5f138c85447cad08e8b91392d46d4a4055c811ac320  data/upd/fcfresh/fcpara.json   # FC-Para, built by scripts/fcpara_build.py
+501ecd618ece6bae031e4d1b5e857198c03dd64a2deca392f0b144065a3931ed  data/upd/kcal/kcal_v1.json   # K-Cal (calibration of the number of heads)
+2b28a81c158ea318866980a85aa8a041261f3bb584856582f5f31ce4af6f5121  data/upd/fcmix/fcmix_v1.json   # FC-Mix (updates mixed with added facts), built by scripts/fcmix_build.py
+5e6394dae8c4421c6c708cf6fad06a4fd7852f923d0ab997e2784b32853473cf  data/upd/memconflict/mc_v1.json   # MemConflict chats and questions, built by scripts/memconflict_build.py from the official release
+53386c85a198bed08a1171909de3bc1c6f424ddd3acee1fc4c63448468095253  data/utf/testing_data/dict_category_double-word_46-400_v1-1.json   # PI-LLM key/value dictionary (Wang & Sun 2025 release)
+24d5c3f09ce0ce15625cb9f8a98f44f0d864ca6c94d7b4ad04eb697ca3a5ff45  data/upd/mab/cr.parquet   # MemoryAgentBench Conflict_Resolution split (official release)
+821a2034d219ab45846873dd14c14f12cfe7776e73527a483f9dac095d38620c  data/upd/lme/oracle.json   # LongMemEval oracle file (official release)
+5f3ec375179e20e2e94469e018189188f34e2e7e5f21cbecbd99fcfa648c1876  data/stale/T1_T2_400_FULL.json   # STALE benchmark file (official release)

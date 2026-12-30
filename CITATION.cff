@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs"
+type: software
+license: MIT
+repository-code: "https://github.com/AryaFayyazi/RII"
+authors:
+  - {family-names: Fayyazi, given-names: Arya}
+  - {family-names: Shokoufa, given-names: Saeid}
+  - {family-names: Azizi, given-names: Seyedarmin}
+  - {family-names: Baghaei Potraghloo, given-names: Erfan}
+  - {family-names: Kamal, given-names: Mehdi}
+  - {family-names: Pedram, given-names: Massoud}
+date-released: "2026-12-29"

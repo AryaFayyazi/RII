@@ -1,0 +1,127 @@
+prereg,test,arm,est,lo,hi,bar,kind,verdict_as_registered
+C,H1 PI seeds 100-119 rii:20 - base,rii:20:src,0.303,0.212,0.395,0,benefit,PASS
+C,H2 rii:20 - rand heads,rii:20:src,0.290,0.198,0.383,0,benefit,PASS
+C,H2 rii:20 - recency,rii:20:src,0.230,0.133,0.323,0,benefit,PASS
+C,H2 rii:20 - all-heads,rii:20:src,0.246,0.126,0.351,0,benefit,PASS
+C,H2b rii:20 - ablation (amendment),rii:20:src,0.314,0.223,0.403,0,benefit,PASS
+C,C4 GSM8K harm (margin -0.03),rii:20:src,-0.105,,,-0.03,harm,FAIL
+C,C4 HotpotQA harm (margin -0.03),rii:20:src,-0.060,,,-0.03,harm,FAIL
+C,C4 MMLU harm (margin -0.03),rii:20:src,-0.036,,,-0.03,harm,FAIL
+R,R1 FC sh conflict rii:20 - base,rii:20:src,0.051,-0.025,0.127,0,benefit,FAIL
+F,F1 FC-fresh conflict,F arm,0.167,0.147,0.185,0,benefit,PASS
+F,F2 PI U=24,F arm,0.513,0.370,0.648,0,benefit,PASS
+G,G1 FC-fresh v2 conflict,P,0.243,0.206,0.275,0,benefit,PASS
+G,G2 HotpotQA,P,-0.004,-0.020,0.012,-0.05,harm,PASS
+G,G3 FC-fresh v2 static,P,-0.007,-0.031,0.014,-0.05,harm,PASS
+H,H1 FC v2 conflict Mistral,P,0.332,0.308,0.356,0,benefit,PASS
+H,H1 FC v2 conflict Qwen14B,P,0.167,0.141,0.196,0,benefit,PASS
+H,H2 HotpotQA Llama,P,0.009,0.001,0.017,-0.05,harm,PASS
+H,H2 HotpotQA Mistral,P,-0.005,-0.016,0.006,-0.05,harm,PASS
+H,H2 HotpotQA Qwen14B,P,0.014,0.002,0.027,-0.05,harm,PASS
+H,H3 FC v2 static Mistral,P,-0.014,-0.031,0.000,-0.05,harm,PASS
+H,H3 FC v2 static Qwen14B,P,-0.007,-0.017,0.000,-0.05,harm,PASS
+H,H4 official MAB conflict pooled,P,0.110,0.064,0.156,0,benefit,PASS
+I,I1 PI seeds 400-419,U,0.715,0.655,0.771,0,benefit,PASS
+I,I2 FC v3 conflict,U,0.238,0.195,0.277,0,benefit,PASS
+I,I3 HotpotQA,U,-0.016,-0.034,0.002,-0.05,harm,PASS
+I,I4 FC v3 static,U,-0.011,-0.032,0.000,-0.05,harm,PASS
+J,J1 official MAB conflict 5 strata,U,0.181,0.125,0.236,0,benefit,PASS
+J,J2 official MAB multi-hop,U,0.003,-0.018,0.025,0,benefit,FAIL
+K,K1 static+rm W - U,W,0.019,0.005,0.033,0,benefit,PASS
+K,K2 PI W - base,W,0.393,0.299,0.488,0,benefit,PASS
+K,K3 FC-synth conflict W - base,W,0.073,0.048,0.098,0,benefit,PASS
+K,K4 HotpotQA W,W,-0.003,-0.020,0.014,-0.05,harm,PASS
+L,L1 MAB U - newest-first,U,0.174,0.073,0.275,0,benefit,PASS
+L,L2 MAB U - CoT,U,0.128,0.018,0.229,0,benefit,PASS
+L,L3 MAB U+CoT - CoT,U,-0.037,-0.156,0.083,0,benefit,FAIL
+L,L4 FC v3 U - random heads,U,0.369,0.331,0.403,0,benefit,PASS
+L,L5a Qwen3-8B FC v3 conflict,U,0.165,0.142,0.186,0,benefit,PASS
+L,L5b Qwen3-8B HotpotQA,U,-0.029,-0.045,-0.013,-0.05,harm,PASS
+M,M1 Gemma12B FC v3 conflict,U,0.027,-0.003,0.060,0,benefit,FAIL
+M,M2 Gemma12B HotpotQA,U,-0.005,-0.019,0.009,-0.05,harm,PASS
+N,N1 Qwen3-30B FC v3 conflict,U,0.142,0.100,0.188,0,benefit,PASS
+N,N2 Qwen3-30B PI,U,0.322,0.143,0.480,0,benefit,PASS
+N,N3 Qwen3-30B HotpotQA,U,0.001,-0.011,0.013,-0.05,harm,PASS
+O,O1 PI dose mean,U,0.573,0.502,0.651,0,benefit,PASS
+O,O2 PI dose slope,U,0.008,-0.032,0.050,0,benefit,FAIL
+O,O3 PI at 64 updates,U,0.557,0.415,0.665,0,benefit,PASS
+Q,Q1 attention share pooled,U,0.603,0.586,0.621,0,benefit,PASS
+Q,Q2 share Qwen7B,U,0.574,0.528,0.617,0,benefit,PASS
+Q,Q2 share Mistral,U,0.606,0.560,0.648,0,benefit,PASS
+Q,Q2 share Llama,U,0.542,0.513,0.576,0,benefit,PASS
+Q,Q2 share Qwen3-8B,U,0.656,0.615,0.696,0,benefit,PASS
+Q,Q2 share Gemma12B,U,0.602,0.545,0.655,0,benefit,PASS
+Q,Q2 share Qwen14B,U,0.639,0.603,0.678,0,benefit,PASS
+Q,Q3 oracle trace causal,OT,0.188,0.169,0.206,0,benefit,PASS
+V,V-B1 FC conflict U - random targets (Q7+M7),U,0.148,0.113,0.177,0,benefit,PASS
+V,V-B2 PI U - random targets (Q7+Q14),U,0.442,0.345,0.534,0,benefit,PASS
+V,V-C1 PI U - base|instr (4 models),U,0.353,0.273,0.433,0,benefit,PASS
+V,V-C2 PI U|instr - base|instr (4 models),U,0.546,0.465,0.616,0,benefit,PASS
+V,V-A1 BABILong qa1 conflict (5 strata),U,0.037,0.019,0.057,0,benefit,PASS
+V,V-A2 BABILong qa1 static (5 strata),U,-0.030,-0.049,-0.013,-0.05,harm,PASS
+V,V-A3 BABILong qa3 4k (4 models),U,0.001,-0.018,0.020,-0.05,harm,PASS
+P29C,C1 PI 1000-1019 X - U' (Llama),all,0.333,0.153,0.511,0,benefit,PASS
+P29C,C2 FC v3 conflict X - base (Llama),all,0.398,0.329,0.470,0,benefit,PASS
+P29C,C3 FC v3 static X - base (Llama),all,-0.058,-0.095,-0.021,-0.05,harm,FAIL
+P29C,C4 HotpotQA X - base (Llama),all,-0.024,-0.041,-0.008,-0.05,harm,PASS
+X,X1 FC v3 conflict Llama-3.3-70B AWQ,U',0.138,0.107,0.170,0,benefit,PASS
+X,X2 HotpotQA Llama-3.3-70B AWQ,U',0.005,-0.002,0.012,-0.05,harm,PASS
+B,B1 FC v3 conflict U - H2O* (3 models),U,0.390,0.361,0.418,0,benefit,PASS
+B,B2 FC v3 conflict U - DoLa* (3 models),U,0.338,0.314,0.360,0,benefit,PASS
+B,B3 PI 1200-1219 U - H2O* (3 models),U,0.257,0.206,0.309,0,benefit,PASS
+B,B4 PI 1200-1219 U - DoLa* (3 models),U,0.258,0.206,0.310,0,benefit,PASS
+Y,Y1 FC v3 conflict Qwen2.5-72B AWQ,U,0.069,0.051,0.097,0,benefit,PASS
+Y,Y2 PI 1300-1319 Qwen2.5-72B AWQ,U,0.208,0.168,0.247,0,benefit,PASS
+Y,Y3 HotpotQA Qwen2.5-72B AWQ,U,0.000,-0.009,0.009,-0.05,harm,PASS
+SB,SB1 StateBench aperiodic pooled 6 models,U,0.033,0.023,0.044,0,benefit,PASS
+SB,SB2 StateBench r-trivial pooled 6 models,U,-0.002,-0.004,0.000,-0.05,harm,PASS
+FP,FP1 FC-para (paraphrased updates) conflict pooled 5 models,U,0.188,0.174,0.203,0,benefit,PASS
+FP,FP2 FC-para static pooled 5 models,U,-0.010,-0.019,0.000,-0.05,harm,PASS
+OK,OK1 OAKS-Novel updated items pooled 5 models,U,0.003,-0.008,0.015,0,benefit,FAIL
+OK,OK2 OAKS-Novel non-updated items pooled 5 models,U,-0.005,-0.009,-0.000,-0.05,harm,PASS
+T1,T1-1 PI 500-509 Gemma-3-27B,U,0.574,0.489,0.659,0,benefit,PASS
+T1,T1-2 HotpotQA Gemma-3-27B,U,0.000,-0.010,0.010,-0.05,harm,PASS
+T1,T1-3 HotpotQA Qwen2.5-14B,U,-0.002,-0.015,0.011,-0.05,harm,PASS
+T1,T1-4 HotpotQA Mistral-7B,U,-0.010,-0.025,0.005,-0.05,harm,PASS
+T1,T1-5 HotpotQA Llama-3.1-8B,U',0.000,-0.011,0.010,-0.05,harm,PASS
+RV,"RV1 PI, RII - counting in the same heads, Qwen2.5-7B",U,0.385,0.233,0.539,0,benefit,PASS
+RV,"RV1 PI, RII - counting in the same heads, Llama-3.1-8B",U',-0.130,-0.226,-0.028,0,benefit,FAIL
+RV,"RV2 updated facts, RII - counting in the same heads, Qwen2.5-7B",U,0.145,0.107,0.184,0,benefit,PASS
+RV,"RV2 updated facts, RII - counting in the same heads, Llama-3.1-8B",U',0.090,0.052,0.124,0,benefit,PASS
+RV,"RV3 PI, RII - recency in the same heads (first form), Qwen2.5-7B",U,0.337,0.248,0.422,0,benefit,PASS
+RV,"RV3 PI, RII - recency in the same heads (first form), Llama-3.1-8B (uninformative, control broken)",U',0.091,0.026,0.167,0,benefit,PASS
+RV,"RV4 updated facts, RII - recency in the same heads (first form), Qwen2.5-7B",U,0.186,0.148,0.222,0,benefit,PASS
+RV,"RV4 updated facts, RII - recency in the same heads (first form), Llama-3.1-8B (uninformative, control broken)",U',0.792,0.762,0.817,0,benefit,PASS
+RV,"RV3s PI, RII - recency sparing the first tokens, Qwen2.5-7B",U,0.559,0.396,0.707,0,benefit,PASS
+RV,"RV3s PI, RII - recency sparing the first tokens, Llama-3.1-8B",U',-0.241,-0.374,-0.122,0,benefit,FAIL
+RV,"RV4s updated facts, RII - recency sparing the first tokens, Qwen2.5-7B",U,0.101,0.072,0.128,0,benefit,PASS
+RV,"RV4s updated facts, RII - recency sparing the first tokens, Llama-3.1-8B",U',0.316,0.278,0.350,0,benefit,PASS
+RV,RV5 FC-Sel replaced facts pooled 4 models,U,0.296,0.265,0.328,0,benefit,PASS
+RV,RV6 FC-Sel repeated facts pooled 4 models,U,0.047,0.021,0.073,-0.05,harm,PASS
+RV,RV7 FC-Sel added facts pooled 4 models,U,-0.188,-0.220,-0.155,-0.05,harm,FAIL
+RV,"RV8 FC-Sel questions about the past, predicted loss (base - RII)",U,0.075,0.017,0.138,0,benefit,PASS
+S,S1 updated facts gpt-oss-20b,U,0.094,0.055,0.138,0,benefit,PASS
+S,S2 PI gpt-oss-20b (strict scorer reads no answer in either arm),U,0.000,0.000,0.000,0,benefit,FAIL
+S,S3 HotpotQA gpt-oss-20b,U,-0.001,-0.017,0.015,-0.05,harm,PASS
+PF,"PF1 PI gpt-oss-20b, reply started for both arms",U,-0.026,-0.098,0.043,0,benefit,FAIL
+W,"W1 updated facts after 32, 64 or 128 thinking tokens, Qwen3-8B",U (answer only),0.139,0.109,0.169,0,benefit,PASS
+W,"W2 updated facts after full thinking, Qwen3-8B",U (answer only),0.006,0.000,0.017,-0.03,harm,PASS
+W,"W3 unchanged facts after full thinking, Qwen3-8B",U (answer only),0.000,0.000,0.000,-0.03,harm,PASS
+W,"W1 updated facts after 32, 64 or 128 thinking tokens, gpt-oss-20b",U (answer only),0.013,-0.015,0.039,0,benefit,FAIL
+W,"W2 updated facts after full thinking, gpt-oss-20b",U (answer only),-0.006,-0.022,0.011,-0.03,harm,PASS
+W,"W3 unchanged facts after full thinking, gpt-oss-20b",U (answer only),0.000,0.000,0.000,-0.03,harm,PASS
+X2,Paraphrased updates gpt-oss-20b,U,0.093,0.066,0.120,0,benefit,PASS
+X2,Paraphrased updates Gemma-3-12B,U,0.079,0.034,0.118,0,benefit,PASS
+NW,NW1 updated facts Qwen3.8-27B,U,-0.021,-0.041,0.000,0,benefit,FAIL
+NW,NW2 PI Qwen3.8-27B,U,-0.100,-0.239,0.074,0,benefit,FAIL
+NW,NW3 HotpotQA Qwen3.8-27B,U,-0.002,-0.013,0.009,-0.05,harm,PASS
+NW,NW1 updated facts Gemma-4-31B (base answers all 711 correctly),U,-0.006,-0.010,-0.001,0,benefit,FAIL
+NW,NW2 PI Gemma-4-31B,U,0.063,-0.015,0.146,0,benefit,FAIL
+NW,NW3 HotpotQA Gemma-4-31B,U,-0.002,-0.013,0.009,-0.05,harm,PASS
+S,S1 updated facts Muse-Glimmer-30B,U,0.001,-0.034,0.042,0,benefit,FAIL
+S,S2 PI Muse-Glimmer-30B,U,0.115,-0.052,0.246,0,benefit,FAIL
+S,S3 HotpotQA Muse-Glimmer-30B,U,0.005,-0.005,0.016,-0.05,harm,PASS
+PF,"PF2 PI Muse-Glimmer-30B, reply started for both arms",U,0.089,-0.074,0.211,0,benefit,FAIL
+X2,Paraphrased updates Muse-Glimmer-30B,U,-0.042,-0.077,-0.006,0,benefit,FAIL
+X2,Paraphrased updates Qwen3.8-27B,U,-0.038,-0.066,-0.010,0,benefit,FAIL
+X2,Paraphrased updates Gemma-4-31B,U,0.059,0.028,0.093,0,benefit,PASS
